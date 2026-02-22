@@ -3,3 +3,29 @@ $bg-color: rgba(0, 0, 0, 0.8);
 body {
   background-color: $bg-color;
 }
+
+@mixin flex($justify: center, $align: center, $direction: row, $gap: 0) {
+  display: flex;
+  justify-content: $justify;
+  align-items: $align;
+  flex-direction: $direction;
+  gap: $gap;
+}
+
+@mixin box($size) {
+  width: $size;
+  height: $size;
+}
+
+.square1 {
+  @include box(100px);
+  background-color: red;
+}
+
+.square2 {
+  @include box(100px);
+  background-color: blue;
+}
+.container {
+  @include flex(end, center, row, 200px);
+}

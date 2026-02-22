@@ -8,7 +8,18 @@ export default function App() {
       <Button />
       <br />
       <br />
-      <button type="button" className={"button"}>Button</button>
+      <button type="button" className={"button"}>
+        Button
+      </button>
+      <br />
+      <br />
+      <hr />
+      <br />
+      <br />
+      <div className="container">
+        <div className="square1"></div>
+        <div className="square2"></div>
+      </div>
     </div>
   );
 }
